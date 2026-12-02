@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.12.2.final using JasperReports Library version 6.12.2-75c5e90a222ab406e416cbf590a5397028a52de3  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="WeatherAlertListReport" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="8527e704-582e-4767-902e-4e98f40ce8ef">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="p4"/>
+	<field name="alertCode" class="java.lang.String"/>
+	<field name="cityName" class="java.lang.String"/>
+	<field name="temperature" class="java.lang.String"/>
+	<field name="status" class="java.lang.String"/>
+	<field name="createdBy" class="java.lang.String"/>
+	<field name="modifiedBy" class="java.lang.String"/>
+	<field name="createdDatetime" class="java.sql.Timestamp"/>
+	<field name="modifiedDatetime" class="java.sql.Timestamp"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="40" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="5" width="555" height="30" uuid="564015fe-9551-4cf0-8eef-2eaf2e608971"/>
+				<textElement textAlignment="Center">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[WEATHER ALERT REPORT]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="10" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="72" height="30" uuid="d7b06782-9c68-4643-9876-89a05b364525"/>
+				<text><![CDATA[ALERT_CODE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="72" y="0" width="69" height="30" uuid="1aaf7226-5469-44e1-b9c7-ca31c6dff243"/>
+				<text><![CDATA[CITY_NAME]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="141" y="0" width="69" height="30" uuid="ea96a811-995b-4614-b823-62e9a229d484"/>
+				<text><![CDATA[TEMPERATURE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="210" y="0" width="69" height="30" uuid="bb1ec890-252f-4352-9791-d5a0e54432aa"/>
+				<text><![CDATA[STATUS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="279" y="0" width="69" height="30" uuid="68334b2f-a0f0-4803-af3a-57cb826497bd"/>
+				<text><![CDATA[CREATED_BY]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="348" y="0" width="69" height="30" uuid="f3d42845-2cff-4913-a3c7-0a30aaa24ee5"/>
+				<text><![CDATA[MODIFIED_BY]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="417" y="0" width="69" height="30" uuid="872841b1-1cd6-4448-a959-e51f662f862a"/>
+				<text><![CDATA[CREATED_DATETIME]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="486" y="0" width="69" height="30" uuid="afc69fb4-2df1-4835-b74c-b867ac6d96c5"/>
+				<text><![CDATA[MODIFIED_DATETIME]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="35" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="72" height="30" uuid="e29c1f67-a92f-434b-8fa1-e84268bd0a2f"/>
+				<textFieldExpression><![CDATA[$F{alertCode}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="72" y="0" width="69" height="30" uuid="bf7db289-11d0-4e91-9b7f-a2c956fd12da"/>
+				<textFieldExpression><![CDATA[$F{cityName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="141" y="0" width="69" height="30" uuid="43523d1f-2ee5-4bb6-89cd-7e993c5bbe66"/>
+				<textFieldExpression><![CDATA[$F{temperature}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="210" y="0" width="69" height="30" uuid="08fc2749-120d-432b-b990-8220b03ba4c3"/>
+				<textFieldExpression><![CDATA[$F{status}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="279" y="0" width="69" height="30" uuid="438da914-66b9-44a4-ac3d-f901c3563c05"/>
+				<textFieldExpression><![CDATA[$F{createdBy}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="348" y="0" width="69" height="30" uuid="5ac8bdd8-72c6-4fd0-98f7-ecf04122f7ff"/>
+				<textFieldExpression><![CDATA[$F{modifiedBy}]]></textFieldExpression>
+			</textField>
+			<textField pattern="yyyy-MM-dd HH:mm:ss">
+				<reportElement x="417" y="0" width="69" height="30" uuid="f897fb3f-9744-49c2-b42b-052a7656df55"/>
+				<textFieldExpression><![CDATA[$F{createdDatetime}]]></textFieldExpression>
+			</textField>
+			<textField pattern="yyyy-MM-dd HH:mm:ss">
+				<reportElement x="486" y="0" width="69" height="30" uuid="3263560b-8dc8-4fd9-af6c-ce6356e1f1a2"/>
+				<textFieldExpression><![CDATA[$F{modifiedDatetime}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="10" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="20" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="10" splitType="Stretch"/>
+	</summary>
+</jasperReport>

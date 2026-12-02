@@ -16,13 +16,6 @@ public class WeatherAlertCtl extends BaseCtl<WeatherAlertBean, WeatherAlertModel
 
 	private static final long serialVersionUID = 1L;
 
-	//private void preload(HttpServletRequest request) {
-		//LinkedHashMap<String, String> statusList = new LinkedHashMap<String, String>();
-		//statusList.put("ON", "ON");
-		//statusList.put("OFF", "OFF");
-		//request.setAttribute("statusList", statusListt);
-	//}
-
 	@Override
 	protected boolean validate(HttpServletRequest request) {
 		boolean pass = true;
@@ -49,6 +42,8 @@ public class WeatherAlertCtl extends BaseCtl<WeatherAlertBean, WeatherAlertModel
 
 		return pass;
 	}
+	
+	
 
 	@Override
 	protected WeatherAlertBean populateBean(HttpServletRequest request) {

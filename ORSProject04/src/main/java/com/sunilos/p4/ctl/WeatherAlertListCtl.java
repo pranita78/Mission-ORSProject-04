@@ -9,7 +9,7 @@ import jakarta.servlet.http.HttpServletRequest;
 
 @WebServlet("/ctl/WeatherAlertListCtl")
 public class WeatherAlertListCtl extends BaseListCtl<WeatherAlertBean, WeatherAlertModel> {
-
+	
 	private static final long serialVersionUID = 1L;
 
 	@Override

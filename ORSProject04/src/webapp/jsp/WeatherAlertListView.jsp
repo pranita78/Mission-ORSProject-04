@@ -23,13 +23,13 @@ String _err = ServletUtility.getErrorMessage(request);
 				<i class="bi bi-cloud-lightning me-2"></i> Weather Alert List
 			</h5>
 			<div class="d-flex gap-2">
-				<a href="#" target="_blank"
+				<a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>" target="_blank"
 					class="btn btn-sm btn-warning fw-semibold"> <i
 					class="bi bi-file-earmark-pdf me-1"></i> Print PDF
-				</a> <a href="#?type=doc" target="_blank"
+				</a> <a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>?type=doc" target="_blank"
 					class="btn btn-sm btn-info fw-semibold"> <i
 					class="bi bi-file-earmark-word me-1"></i> Print DOC
-				</a> <a href="<%=ORSView.WEATHER_ALERT_CTL%>"
+				</a> <a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>"
 					class="btn btn-sm btn-light text-primary fw-semibold"> <i
 					class="bi bi-plus-circle me-1"></i> Add Weather Alert
 				</a>

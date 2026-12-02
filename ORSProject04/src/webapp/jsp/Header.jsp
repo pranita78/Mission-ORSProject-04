@@ -367,6 +367,19 @@ String displayName = loggedIn ? userBean.getFirstName() + " (" + session.getAttr
     <i class="bi bi-list-ul me-2 text-primary"></i> Order List
 </a></li>
 
+<!-- PARKING -->
+<li>
+    <h6 class="dropdown-header text-uppercase text-info small">
+        <i class="bi bi-p-square me-1"></i> Parking
+    </h6>
+</li>
+<li><a class="dropdown-item" href="<%=ORSView.PARKING_CTL%>">
+    <i class="bi bi-plus-circle me-2 text-success"></i> Add Parking
+</a></li>
+<li><a class="dropdown-item" href="<%=ORSView.PARKING_LIST_CTL%>">
+    <i class="bi bi-list-ul me-2 text-primary"></i> Parking List
+</a></li>
+
  <!-- HOTEL-->
 <li>
     <h6 class="dropdown-header text-uppercase text-info small">

@@ -1,6 +1,8 @@
 package com.sunilos.p4.bean;
 
 import java.sql.ResultSet;
+
+
 import java.sql.SQLException;
 
 public class WeatherAlertBean extends BaseBean {
@@ -68,5 +70,6 @@ public class WeatherAlertBean extends BaseBean {
 			e.printStackTrace();
 		}
 	}
+	
 }
 
