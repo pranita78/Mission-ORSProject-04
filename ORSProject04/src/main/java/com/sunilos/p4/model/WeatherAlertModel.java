@@ -125,3 +125,4 @@ public class WeatherAlertModel extends BaseModel<WeatherAlertBean> {
 		return "st_weather_alert";
 	}
 }
+

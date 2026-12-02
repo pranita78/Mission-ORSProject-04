@@ -20,7 +20,7 @@ public class WeatherAlertReportCtl extends BaseReportCtl<WeatherAlertBean> {
 
     @Override
     public String getView() {
-        return "/reports/WeatherAlertListReport_1.jrxml";
+        return ORSView.WEATHER_ALERT_REPORT_VIEW;
     }
 
     @Override
