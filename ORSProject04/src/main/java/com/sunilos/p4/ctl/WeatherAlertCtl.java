@@ -42,9 +42,6 @@ public class WeatherAlertCtl extends BaseCtl<WeatherAlertBean, WeatherAlertModel
 
 		return pass;
 	}
-	
-	
-
 	@Override
 	protected WeatherAlertBean populateBean(HttpServletRequest request) {
 		WeatherAlertBean bean = new WeatherAlertBean();

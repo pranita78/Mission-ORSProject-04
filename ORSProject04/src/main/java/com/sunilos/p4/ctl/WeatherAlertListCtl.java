@@ -37,3 +37,5 @@ public class WeatherAlertListCtl extends BaseListCtl<WeatherAlertBean, WeatherAl
 		return new WeatherAlertModel();
 	}
 }
+
+
