@@ -26,11 +26,10 @@ String _err = ServletUtility.getErrorMessage(request);
 				<a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>" target="_blank"
 					class="btn btn-sm btn-warning fw-semibold"> <i
 					class="bi bi-file-earmark-pdf me-1"></i> Print PDF
-				</a>
-				 <a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>?type=doc" target="_blank"
+				</a> <a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>?type=doc" target="_blank"
 					class="btn btn-sm btn-info fw-semibold"> <i
 					class="bi bi-file-earmark-word me-1"></i> Print DOC
-				</a> <a href="<%=ORSView.WEATHER_ALERT_REPORT_CTL%>"
+				</a> <a href="<%=ORSView.WEATHER_ALERT_CTL%>"
 					class="btn btn-sm btn-light text-primary fw-semibold"> <i
 					class="bi bi-plus-circle me-1"></i> Add Weather Alert
 				</a>
@@ -66,7 +65,7 @@ String _err = ServletUtility.getErrorMessage(request);
 			<%
 			}
 			%>
-			
+
 			<div class="table-responsive">
 				<table class="table table-hover align-middle mb-0">
 					<thead class="table-dark">
