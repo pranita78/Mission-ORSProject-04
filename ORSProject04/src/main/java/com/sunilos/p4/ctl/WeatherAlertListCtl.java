@@ -38,4 +38,3 @@ public class WeatherAlertListCtl extends BaseListCtl<WeatherAlertBean, WeatherAl
 	}
 }
 
-

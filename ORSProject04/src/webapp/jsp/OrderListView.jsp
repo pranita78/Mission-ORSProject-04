@@ -13,7 +13,6 @@ List list = ServletUtility.getList(request);
 Iterator<OrderBean> it = list.iterator();
 String _err = ServletUtility.getErrorMessage(request);
 %>
-
 <div class="container-fluid px-4 py-4" style="max-width: 900px;">
 	<div class="card border-0 shadow-sm rounded-4 overflow-hidden">
 
@@ -23,31 +22,19 @@ String _err = ServletUtility.getErrorMessage(request);
 			<h5 class="mb-0 fw-bold">
 				<i class="bi bi-bag-check me-2"></i> Order List
 			</h5>
-			
-<div class="d-flex gap-2">
-
-    <a href="<%=ORSView.ORDER_REPORT_CTL%>?type=pdf"
-       target="_blank"
-       class="btn btn-sm btn-warning fw-semibold">
-        <i class="bi bi-file-earmark-pdf me-1"></i>
-        Print PDF
-    </a>
-
-    <a href="<%=ORSView.ORDER_REPORT_CTL%>?type=doc"
-       target="_blank"
-       class="btn btn-sm btn-info fw-semibold">
-        <i class="bi bi-file-earmark-word me-1"></i>
-        Print DOC
-    </a>
-
-    <a href="<%=ORSView.ORDER_CTL%>"
-       class="btn btn-sm btn-light text-primary fw-semibold">
-        <i class="bi bi-plus-circle me-1"></i>
-        Add Order
-    </a>
-
-</div>
-
+			<div class="d-flex gap-2">
+				<a href="<%=ORSView.ORDER_REPORT_CTL%>" target="_blank"
+					class="btn btn-sm btn-warning fw-semibold"> <i
+					class="bi bi-file-earmark-pdf me-1"></i> Print PDF
+				</a> <a href="<%=ORSView.ORDER_REPORT_CTL%>?type=doc" target="_blank"
+					class="btn btn-sm btn-info fw-semibold"> <i
+					class="bi bi-file-earmark-word me-1"></i> Print DOC
+				</a> <a href="<%=ORSView.ORDER_CTL%>"
+					class="btn btn-sm btn-light text-primary fw-semibold"> <i
+					class="bi bi-plus-circle me-1"></i> Add Order
+				</a>
+			</div>
+		</div>
 
 		<form action="<%=ORSView.ORDER_LIST_CTL%>" method="POST">
 			<input type="hidden" name="pageNo" value="<%=pageNo%>"> <input
@@ -113,7 +100,7 @@ String _err = ServletUtility.getErrorMessage(request);
 						</tr>
 						<%
 						}
-						%>  	
+						%>
 					</tbody>
 				</table>
 			</div>

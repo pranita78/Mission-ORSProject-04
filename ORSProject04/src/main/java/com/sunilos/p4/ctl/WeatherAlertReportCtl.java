@@ -28,3 +28,4 @@ public class WeatherAlertReportCtl extends BaseReportCtl<WeatherAlertBean> {
         return "WEATHER_ALERT_COMPILED_REPORT";
     }
 }
+

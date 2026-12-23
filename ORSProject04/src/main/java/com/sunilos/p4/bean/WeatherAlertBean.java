@@ -70,6 +70,5 @@ public class WeatherAlertBean extends BaseBean {
 			e.printStackTrace();
 		}
 	}
-	
 }
 

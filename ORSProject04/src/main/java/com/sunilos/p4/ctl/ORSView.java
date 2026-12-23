@@ -83,6 +83,8 @@ public interface ORSView {
 	public String DOCTOR_LIST_VIEW = PAGE_FOLDER + "/DoctorListView.jsp";
 	public String PARKING_VIEW = PAGE_FOLDER + "/ParkingView.jsp";
 	public String PARKING_LIST_VIEW = PAGE_FOLDER + "/ParkingListView.jsp";
+	public String VEHICLE_VIEW = PAGE_FOLDER + "/VehicleView.jsp";
+	public String VEHICLE_LIST_VIEW = PAGE_FOLDER + "/VehicleListView.jsp";
 
 
 	public String ERROR_CTL = "/ctl/MarksheetCtl";
@@ -127,6 +129,8 @@ public interface ORSView {
 	public String SUBJECT_REPORT_CTL = APP_CONTEXT + "/ctl/SubjectReportCtl";
 	public String MARKSHEET_REPORT_CTL = APP_CONTEXT + "/ctl/MarksheetReportCtl";
 	public String FACULTY_REPORT_CTL = APP_CONTEXT + "/ctl/FacultyReportCtl";
+	public String VEHICLE_REPORT_CTL = APP_CONTEXT + "/ctl/VehicleReportCtl";
+	
 	public String PRODUCT_CTL = APP_CONTEXT + "/ctl/ProductCtl";
 	public String PRODUCT_LIST_CTL = APP_CONTEXT + "/ctl/ProductListCtl";
 	public String SUBSCRIPTION_CTL = APP_CONTEXT + "/ctl/SubscriptionCtl";
@@ -169,6 +173,8 @@ public interface ORSView {
 	public String DOCTOR_LIST_CTL = APP_CONTEXT + "/ctl/DoctorListCtl";
 	public String PARKING_CTL = APP_CONTEXT + "/ctl/ParkingCtl";
 	public String PARKING_LIST_CTL = APP_CONTEXT + "/ctl/ParkingListCtl";
+	public String VEHICLE_CTL = APP_CONTEXT + "/ctl/VehicleCtl";
+	public String VEHICLE_LIST_CTL = APP_CONTEXT + "/ctl/VehicleListCtl";
 
 
 	
@@ -182,5 +188,6 @@ public interface ORSView {
 	public String FACULTY_REPORT_VIEW = "/reports/FacultyListReport.jrxml";
 	public String WEATHER_ALERT_REPORT_VIEW = "/reports/WeatherAlertListReport_1.jrxml";
 	public String ORDER_REPORT_VIEW = "/reports/OrderListReport.jrxml";
+	public String VEHICLE_REPORT_VIEW = "/reports/VehicleListReport.jrxml";
 
 }
